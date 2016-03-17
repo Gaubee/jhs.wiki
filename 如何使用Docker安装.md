@@ -28,5 +28,6 @@ JHS_SILENCE_LOG=true #关闭日志打印，提升访问速度
 
 5. 点击左上角RESTART，容器重启后看到网站
 ![image](https://cloud.githubusercontent.com/assets/2151644/13838369/5b345292-ec4e-11e5-8496-1663f9ea38f8.png)
+
 > PS: 这里JHS是代理了本地的静态文件服务器。从而提供了es7代码编译、sass代码编译、less代码编译的功能
-> 目前sass编译享有JHS系统的继承功能，在多层ROOT中，你可以直接import子目录的文件
+目前sass编译享有JHS系统的继承功能，在多层ROOT中，你可以直接import子目录的文件
